@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global styles */
+body {
+  @apply min-h-screen bg-gradient-to-r from-blue-400 via-indigo-500 to-purple-600;
+}
